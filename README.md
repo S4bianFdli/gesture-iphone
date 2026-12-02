@@ -1,3 +1,15 @@
+Gesture Reactions - versi Python dari fitur "Reactions" iPhone (FaceTime / video effects).
+
+Gestur -> efek:
+  jempol naik (1 tangan)        -> bubble jempol atas
+  jempol turun (1 tangan)       -> bubble jempol bawah
+  dua jempol naik (tahan)       -> kembang api
+  dua jempol turun (tahan)      -> awan + hujan
+  bentuk hati (dua tangan)      -> hati-hati melayang
+  peace satu tangan             -> balon
+  peace dua tangan              -> confetti
+  jari metal / rock (index+kelingking) -> sinar laser
+
 Cara pakai
 
 Install:
